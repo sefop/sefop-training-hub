@@ -4,6 +4,12 @@
 
 by Francisco Zenteno Smith
 
+> [!IMPORTANT]
+>
+> This repository is frozen at the edition of November 2026 and no longer receives updates. For the
+> latest release of the book, contact the author on
+> [LinkedIn](https://www.linkedin.com/in/francisco-zenteno-smith/).
+
 This book serves two audiences:
 
 1. **Operations research scientists** who want to ship decision-support software with professional standards.
