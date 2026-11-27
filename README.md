@@ -4,10 +4,11 @@
 
 by Francisco Zenteno Smith
 
-> [!IMPORTANT]
+> [!NOTE]
 >
-> This repository is frozen at the edition of November 2026 and no longer receives updates. For the
-> latest release of the book, contact the author on
+> **Preliminary edition (November 2026).** _DecisionOps in Practice_ is in editorial review toward
+> its first release. This edition stays available as published; the next version will be announced
+> on [SEFOP](https://github.com/sefop). For the latest draft, contact the author on
 > [LinkedIn](https://www.linkedin.com/in/francisco-zenteno-smith/).
 
 This book serves two audiences:
